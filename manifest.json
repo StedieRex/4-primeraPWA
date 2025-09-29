@@ -9,12 +9,12 @@
     "orientation": "portrait-primary",
     "icons": [
         {
-            "src": "recursos/icono.png",
+            "src": "icono.png",
             "sizes": "192x192",
             "type": "image/png"
         },
         {
-            "src": "recursos/icono.png",
+            "src": "icono.png",
             "sizes": "512x512",
             "type": "image/png"
         }

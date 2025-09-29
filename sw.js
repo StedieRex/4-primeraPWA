@@ -3,8 +3,15 @@ const ARCHIVOS_CACHE = [
     '/',
     '/index.html',
     '/manifest.json',
-    '/recursos/icono.png',
-    '/recursos/icono.png'
+    '/icono.png',
+    '/estilos/estilos.css',
+    '/estilos/fondoMetro.jpg',
+    '/recursos/1.jpg',
+    '/recursos/2.jpg',
+    '/recursos/3.png',
+    '/recursos/camara.png',
+    '/app.js',
+    '/README.MD'
 ];
 
 // Instalación
